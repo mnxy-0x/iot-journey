@@ -1,0 +1,43 @@
+I (4141) wifi:state: init -> auth (0xb0)
+I (4171) wifi:state: auth -> assoc (0x0)
+I (4181) wifi:state: assoc -> run (0x10)
+I (4231) wifi:connected with tecno9, aid = 2, channel 6, BW20, bssid = 22:de:a2:81:88:1d
+I (4241) wifi:security: WPA2-PSK, phy: bgn, rssi: -43, cipher(pairwise:0x3, group:0x3), pmf:0
+I (4241) wifi:pm start, type: 1
+
+I (4241) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (4251) wifi_sta: STA_CONNECTED: associated, no IP yet
+I (4291) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+I (4291) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+I (5281) esp_netif_handlers: sta ip: 10.208.230.94, mask: 255.255.255.0, gw: 10.208.230.197
+I (5281) wifi_sta: got ip: 10.208.230.94
+
+** after i plugged the router's power, and re-plugg again:
+
+W (682721) wifi_sta: STA_DISCONNECTED reason=1, retry in 1000 ms
+W (686131) wifi_sta: STA_DISCONNECTED reason=201, retry in 2000 ms
+W (690541) wifi_sta: STA_DISCONNECTED reason=201, retry in 4000 ms
+W (696951) wifi_sta: STA_DISCONNECTED reason=201, retry in 8000 ms
+W (707361) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+W (725771) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+W (744181) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+W (762591) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+W (781001) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+W (799411) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+W (817821) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+W (836231) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+W (854641) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+W (873051) wifi_sta: STA_DISCONNECTED reason=201, retry in 16000 ms
+I (889061) wifi:state: init -> auth (0xb0)
+I (889101) wifi:state: auth -> assoc (0x0)
+I (889121) wifi:state: assoc -> run (0x10)
+I (889191) wifi:connected with tecno9, aid = 1, channel 6, BW20, bssid = 2a:a0:c8:f1:24:60
+I (889191) wifi:security: WPA2-PSK, phy: bgn, rssi: -36, cipher(pairwise:0x3, group:0x3), pmf:0
+I (889201) wifi:pm start, type: 1
+
+I (889201) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (889211) wifi_sta: STA_CONNECTED: associated, no IP yet
+I (889271) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us
+I (889271) wifi:AP's beacon interval = 102400 us, DTIM period = 2
+I (890251) esp_netif_handlers: sta ip: 10.208.230.94, mask: 255.255.255.0, gw: 10.208.230.197
+I (890251) wifi_sta: got ip: 10.208.230.94

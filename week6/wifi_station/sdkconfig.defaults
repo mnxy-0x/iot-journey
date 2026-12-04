@@ -1,0 +1,4 @@
+# Defaults for wifi_station. NO SECRETS IN THIS FILE.
+# SSID/password are set interactively in `idf.py menuconfig` and land in
+# sdkconfig (gitignored).
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y

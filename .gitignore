@@ -3,3 +3,6 @@ build/
 *.exe
 median
 data/
+sdkconfig
+sdkconfig.old
+build/

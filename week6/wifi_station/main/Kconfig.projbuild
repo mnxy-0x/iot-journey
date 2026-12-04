@@ -1,0 +1,15 @@
+menu "WiFi Station Configuration"
+
+    config APP_WIFI_SSID
+        string "WiFi SSID"
+        default "myssid"
+        help
+            Name of the 2.4 GHz network to join.
+
+    config APP_WIFI_PASSWORD
+        string "WiFi password"
+        default "mypassword"
+        help
+            Password of that network (8-63 characters for WPA2).
+
+endmenu
