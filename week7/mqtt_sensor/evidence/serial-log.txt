@@ -1,0 +1,16 @@
+I (442990) week7: published msg_id=740: {"id":"esp32-adel","ts":442468,"t":28.2,"h":63.0}
+I (443300) week7: PUBLISHED ack, msg_id=740
+I (452990) week7: published msg_id=48398: {"id":"esp32-adel","ts":452468,"t":28.2,"h":62.9}
+I (453340) week7: PUBLISHED ack, msg_id=48398
+I (462990) week7: published msg_id=54618: {"id":"esp32-adel","ts":462468,"t":28.2,"h":62.9}
+I (463380) week7: PUBLISHED ack, msg_id=54618
+I (472990) week7: published msg_id=2346: {"id":"esp32-adel","ts":472468,"t":28.2,"h":63.0}
+I (473010) week7: PUBLISHED ack, msg_id=2346
+I (482990) week7: published msg_id=46925: {"id":"esp32-adel","ts":482468,"t":28.2,"h":62.9}
+I (483020) week7: PUBLISHED ack, msg_id=46925
+I (492990) week7: published msg_id=17735: {"id":"esp32-adel","ts":492468,"t":28.2,"h":62.9}
+I (493300) week7: PUBLISHED ack, msg_id=17735
+I (502990) week7: published msg_id=33563: {"id":"esp32-adel","ts":502468,"t":28.2,"h":62.7}
+I (503310) week7: PUBLISHED ack, msg_id=33563
+I (512990) week7: published msg_id=33121: {"id":"esp32-adel","ts":512468,"t":28.2,"h":62.7}
+I (513020) week7: PUBLISHED ack, msg_id=33121

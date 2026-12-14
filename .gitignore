@@ -1,8 +1,11 @@
 build/
+managed_components/
+build_log.txt
+.vscode/
 *.o
 *.exe
 median
 data/
 sdkconfig
 sdkconfig.old
-build/
+*.zip

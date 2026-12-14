@@ -1,0 +1,13 @@
+1797229590: Received PUBLISH from esp32-adel (d0, q1, r0, m24217, 'home/lab/sensor01/temp', ... (49 bytes))
+1797229590: Sending PUBACK to esp32-adel (m24217, rc0)
+1797229600: Received PUBLISH from esp32-adel (d0, q1, r0, m57735, 'home/lab/sensor01/temp', ... (49 bytes))
+1797229600: Sending PUBACK to esp32-adel (m57735, rc0)
+1797229603: Received PINGREQ from esp32-adel
+1797229603: Sending PINGRESP to esp32-adel
+1797229610: Received PUBLISH from esp32-adel (d0, q1, r0, m12901, 'home/lab/sensor01/temp', ... (49 bytes))
+1797229610: Sending PUBACK to esp32-adel (m12901, rc0)
+1797229619: Received PINGREQ from esp32-adel
+1797229619: Sending PINGRESP to esp32-adel
+1797229620: Received PUBLISH from esp32-adel (d0, q1, r0, m54707, 'home/lab/sensor01/temp', ... (49 bytes))
+1797229620: Sending PUBACK to esp32-adel (m54707, rc0)
+home/lab/sensor01/status offline

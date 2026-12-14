@@ -1,0 +1,10 @@
+Client sub_phone received PUBLISH (d0, q1, r0, m173, 'home/lab/sensor01/temp', ... (49 bytes))
+Client sub_phone sending PUBACK (m173, rc0)
+home/lab/sensor01/temp {"id":"esp32-adel","ts":502468,"t":28.2,"h":62.7}
+Client sub_phone received PUBLISH (d0, q1, r0, m174, 'home/lab/sensor01/temp', ... (49 bytes))
+Client sub_phone sending PUBACK (m174, rc0)
+home/lab/sensor01/temp {"id":"esp32-adel","ts":512468,"t":28.2,"h":62.7}
+Client sub_phone received PUBLISH (d0, q1, r0, m175, 'home/lab/sensor01/temp', ... (49 bytes))
+Client sub_phone sending PUBACK (m175, rc0)
+home/lab/sensor01/temp {"id":"esp32-adel","ts":522468,"t":28.2,"h":62.8}
+Client sub_phone received PUBLISH (d0, q1, r0, m176, 'home/lab/sensor01/temp', ... (49 bytes))

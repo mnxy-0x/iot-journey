@@ -1,0 +1,26 @@
+menu "Week 7 Sensor Node"
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default "myssid"
+
+    config WIFI_PASSWORD
+        string "WiFi password"
+        default "mypassword"
+
+    config BROKER_URI
+        string "MQTT broker URI"
+        default "mqtt://192.168.1.10:1883"
+        help
+            Run ipconfig on the laptop: DHCP can change this address.
+
+    config DEVICE_ID
+        string "Device id (also the MQTT client id)"
+        default "esp32-01"
+
+    config DHT_GPIO
+        int "DHT22 data GPIO (output-capable; avoid 0, 2, 12, 15)"
+        range 1 33
+        default 4
+
+endmenu
